@@ -5,12 +5,14 @@
   align-items: center;
   list-style-type: none;
   flex-wrap: nowrap;
+  margin-bottom: 22px;
 }
 .para {
   font-family: Roboto;
   color: #000000;
   font-size: 18px;
   margin: 10px;
+  margin-left: 8px;
 }
 .btn {
   padding: 10px;
@@ -22,4 +24,57 @@
   border-radius: 10px;
   cursor: pointer;
   margin: 16px;
+}
+
+.text-con {
+  display: flex;
+}
+.check-box {
+  width: 18px;
+  height: 18px;
+  margin-bottom: 0px;
+  margin-top: 12px;
+}
+
+.strike {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.save-btn {
+  background-color: rgb(69, 114, 228);
+  color: #fff;
+  font-family: Roboto;
+  font-weight: 400;
+  padding-right: 10px;
+  padding-left: 10px;
+  font-size: 14px;
+  height: 3vh;
+  border-radius: 6px;
+  border: none;
+  margin-left: 10px;
+  outline: none;
+  cursor: pointer;
+}
+
+.edit-btn {
+  padding-right: 10px;
+  padding-left: 10px;
+  background-color: #ffffff;
+  font-family: Roboto;
+  outline: none;
+  height: 3vh;
+  font-size: 14px;
+  border: 2px #ff0b37 solid;
+  color: #ff0b37;
+  border-radius: 6px;
+  cursor: pointer;
+  margin: 5px;
+}
+
+.edit-input {
+  padding: 4px;
+  font-size: 14px;
+  width: 20vw;
+  border-radius: 12px;
 }
